@@ -1,0 +1,68 @@
+02.11 9:32 PM
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Payment Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f4f6f9;
+            padding: 40px;
+        }
+        .container {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            max-width: 400px;
+            margin: auto;
+        }
+        h2 {
+            color: #333;
+        }
+        .upi {
+            font-weight: bold;
+            color: #0066cc;
+        }
+        .amount {
+            font-size: 20px;
+            margin: 10px 0;
+            color: green;
+        }
+        .btn {
+            display: block;
+            margin: 15px 0;
+            padding: 12px;
+            background-color: #0066cc;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        .btn:hover {
+            background-color: #004999;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h2>Event Registration Payment</h2>
+    <p>UPI ID:</p>
+    <p class="upi">dineshkumar021105@okaxis</p>
+    <p class="amount">Amount: ₹100</p>
+    <!-- UPI Payment Link -->
+    <a class="btn" 
+       href="upi://pay?pa=dineshkumar021105@okaxis&pn=DineshKumar&am=100&cu=INR">
+       Pay ₹100 Now
+    </a>
+    <!-- Google Form Link -->
+    <a class="btn" 
+       href="https://docs.google.com/forms/d/e/1FAIpQLSeItN0TFUHMh8Kz24gZ5vQVEtcfHjDSYWFxzBqbWaKtAF3zXA/viewform" 
+       target="_blank">
+       Fill Registration Form
+    </a>
+</div>
+</body>
+</html>
+
